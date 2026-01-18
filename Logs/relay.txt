@@ -1,0 +1,76 @@
+[2026-01-18T05:20:21.666Z] [INFO] === RELAY SERVER STARTED ===
+[2026-01-18T05:20:21.666Z] [INFO] Creating RelayEditor...
+[2026-01-18T05:20:21.666Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "9001",
+  "29712",
+  "180"
+]
+[2026-01-18T05:20:21.666Z] [INFO] Parsed config: {
+  "port": 9001,
+  "editorPid": "29712",
+  "shutdownDelaySeconds": 180
+}
+[2026-01-18T05:20:21.666Z] [INFO] Initializing relay components...
+[2026-01-18T05:20:21.666Z] [INFO] Starting relay server...
+[2026-01-18T05:20:21.672Z] [INFO] WebSocket server started
+[2026-01-18T05:20:21.672Z] [INFO] Relay server initialization completed
+[2026-01-18T05:20:24.755Z] [INFO] Unity client connected with ID: editor-29712-tt6bcm
+[2026-01-18T09:12:23.354Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T09:12:23.367Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T09:12:23.375Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T09:12:42.532Z] [INFO] Unity client connected with ID: editor-29712-b7uxet
+[2026-01-18T09:13:33.075Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T09:13:33.076Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T09:13:33.076Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T09:13:40.791Z] [INFO] Unity client connected with ID: editor-29712-yllz5q
+[2026-01-18T09:16:34.788Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T09:16:34.789Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T09:16:34.789Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T09:16:41.530Z] [INFO] Unity client connected with ID: editor-29712-89x52z
+[2026-01-18T09:45:31.454Z] [INFO] Shutdown request received from client editor-29712-89x52z
+[2026-01-18T09:45:31.459Z] [INFO] Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-01-18T09:45:31.459Z] [INFO] Shutdown: Initiating graceful shutdown: Shutdown requested by client
+[2026-01-18T09:45:31.498Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T09:45:31.498Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T09:45:31.499Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T09:48:36.528Z] [INFO] === RELAY SERVER STARTED ===
+[2026-01-18T09:48:36.529Z] [INFO] Parsed config: {
+  "port": 9001,
+  "editorPid": "16648",
+  "shutdownDelaySeconds": 180
+}
+[2026-01-18T09:48:36.529Z] [INFO] Command line arguments: [
+  "bun",
+  "B:/~BUN/root/relay_win.exe",
+  "9001",
+  "16648",
+  "180"
+]
+[2026-01-18T09:48:36.529Z] [INFO] Initializing relay components...
+[2026-01-18T09:48:36.529Z] [INFO] Creating RelayEditor...
+[2026-01-18T09:48:36.529Z] [INFO] Starting relay server...
+[2026-01-18T09:48:36.535Z] [INFO] WebSocket server started
+[2026-01-18T09:48:36.535Z] [INFO] Relay server initialization completed
+[2026-01-18T09:48:37.519Z] [INFO] Unity client connected with ID: editor-16648-krd8v6
+[2026-01-18T13:06:06.064Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T13:06:06.063Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T13:06:06.073Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T13:06:14.181Z] [INFO] Unity client connected with ID: editor-16648-s48kxz
+[2026-01-18T13:25:14.539Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T13:25:14.542Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T13:25:14.541Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T13:25:16.326Z] [INFO] Unity client connected with ID: editor-16648-szddo3
+[2026-01-18T13:29:52.476Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T13:29:52.476Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T13:29:52.476Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T13:29:59.613Z] [INFO] Unity client connected with ID: editor-16648-57na5q
+[2026-01-18T13:31:21.013Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T13:31:21.013Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T13:31:21.013Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T13:31:28.130Z] [INFO] Unity client connected with ID: editor-16648-xe1jg7
+[2026-01-18T13:33:05.261Z] [INFO] Client disconnected - blocking incoming messages and caching for replay
+[2026-01-18T13:33:05.262Z] [WARN] Client disconnected - cloud session will persist until auto-shutdown, reason: Client disconnected
+[2026-01-18T13:33:05.262Z] [INFO] Auto-shutdown timer started due to client disconnection
+[2026-01-18T13:33:11.834Z] [INFO] Unity client connected with ID: editor-16648-hbb7gu

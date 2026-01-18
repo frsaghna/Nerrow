@@ -1,0 +1,25 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Logs]/
+/[MemoryCaptures]/
+
+# Asset Import Overrides
+/[Aa]ssets/AddressableAssetsData/*/*.bin*
+/[Aa]ssets/StreamingAssets/aa/*
+
+# Never ignore Asset meta files
+!/[Aa]ssets/**/*.meta
+
+# IDE files (Visual Studio / JetBrains Rider / VS Code)
+.vs/
+.idea/
+*.sln
+*.csproj
+*.unitypackage
+
+# OS generated files
+.DS_Store
+Thumbs.db
